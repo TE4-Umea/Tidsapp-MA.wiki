@@ -2,7 +2,7 @@
 
 On this page we'll go through how to install dependencies necessary to run the application.
 
-### PIP3
+### Flask
 
 Start by opening the command line. To do this, open the Windows tab and search for cmd.
 
@@ -12,8 +12,8 @@ In your command line, type `pip3 install flask`.
 
 This one is similar to the previous installation. Open the command line, cmd, once again. 
 
-This time, type `pip install -U python-dotenv`.
+This time, type `pip3 install -U python-dotenv`.
 
 ### MySQL Connector
 
-For the final installation, type `pip install mysql-connector-python` in the command line.
+For the final installation, type `pip3 install mysql-connector-python` in the command line.
