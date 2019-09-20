@@ -1,11 +1,15 @@
 On this page, information related to the backend side of the program will be displayed. The payload described further down on the page might look something like the following: 
 
-`{
+```javascript
+{
     "token": "ATokenDecidedOnInEnv",
     "user_id": "AUniqueId",
     "user_name": "test.testsson",
     "text": ""
-}` 
+}
+```
+
+
 
 Where the `text` is the most significant for the program as that is what contains the argument necessary to run the commands. For example, when running the `team/create` command, `text` is what contains the name for the new team.
 
