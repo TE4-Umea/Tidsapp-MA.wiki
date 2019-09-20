@@ -1,9 +1,11 @@
-
-`user/status` View information about yourself
+`user/status` View information about yourself 
+Payload required: Which user is issuing the command
 
 `user/track` Toggle tracking the time you spend working
+Payload required: Which user is issuing the command
 
 `user/join/project` Join a project
+Payload required: Which user is issuing the command + The project the user wants to delete
 
 `user/join/team` Join a team
 
