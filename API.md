@@ -26,9 +26,8 @@ On this page, information related to the backend side of the program will be dis
 - Unsuccessful return: "Error has occurred. The specified project does not exist."
 
 `team/display` View all teams
-- Payload required:
-- Succesful return: 
-- Unsuccessful return: 
+- Payload required: 
+- return: "These are the currently existing teams (list of teams)"
 
 `project/display` View your projects
 - Payload required: Which user is issuing the command
