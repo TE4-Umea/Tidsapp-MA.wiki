@@ -34,7 +34,7 @@ Where the `text` is the most significant for the program as that is what contain
 - Unsuccessful return: "Error has occurred. The specified project does not exist."
 
 `team/display` View all teams
-- Payload required: 
+- Payload required: None
 - return: "These are the currently existing teams (list of teams)"
 
 `project/display` View your projects
@@ -43,7 +43,7 @@ Where the `text` is the most significant for the program as that is what contain
 - Unsuccessful return: 
 
 `manager/status` View the status of all users
-- Payload required: 
+- Optional payload: Which user to view the status of 
 - Succesful return: 
 - Unsuccessful return: 
 
