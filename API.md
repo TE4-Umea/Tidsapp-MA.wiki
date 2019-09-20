@@ -5,9 +5,10 @@ Payload required: Which user is issuing the command
 Payload required: Which user is issuing the command
 
 `user/join/project` Join a project
-Payload required: Which user is issuing the command + The project the user wants to delete
+Payload required: Which user is issuing the command + The project the user wants to join
 
 `user/join/team` Join a team
+Payload required: Which user is issuing the command + The team the user wants to join
 
 `team/display` View all teams
 
