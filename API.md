@@ -1,4 +1,4 @@
-On this page, information related to the backend side of the program will be displayed. The payload described might look something like the following: 
+On this page, information related to the backend side of the program will be displayed. The payload described further down on the page might look something like the following: 
 
 `{
     "token": "ATokenDecidedOnInEnv",
