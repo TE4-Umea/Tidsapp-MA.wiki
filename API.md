@@ -17,8 +17,8 @@ On this page, information related to the backend side of the program will be dis
 
 `user/join/project` Join a project
 - Payload required: Which user is issuing the command + The project the user wants to join
-- Succesful return: 
-- Unsuccessful return: 
+- Succesful return: "Project successfully joined."
+- Unsuccessful return: "Error has occurred. The specified project does not exist."
 
 `user/join/team` Join a team
 - Payload required: Which user is issuing the command + The team the user wants to join
