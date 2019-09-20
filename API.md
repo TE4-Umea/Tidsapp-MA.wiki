@@ -17,14 +17,14 @@ Payload required: Which user is issuing the command + The project the user wants
 
 `manager/move` Move user to a new team
 
-`` Create a team
+`team/create` Create a team
 
-`` Update the name of a team
+`team/update` Update the name of a team
 
-`` Delete a team
+`team/delete` Delete a team
 
-`` Create a project
+`project/create` Create a project
 
-`` Update the name of a project
+`project/update` Update the name of a project
 
-`` Delete a project
+`project/delete` Delete a project
