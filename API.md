@@ -19,41 +19,51 @@
 - Unsuccsessful return: 
 
 `team/display` View all teams
+Payload required:
 - Succesful return: 
 - Unsuccsessful return: 
 
 `project/display` View your projects
+Payload required: Which user is issuing the command
 - Succesful return: 
 - Unsuccsessful return: 
 
 `manager/status` View the status of all users
+Payload required: 
 - Succesful return: 
 - Unsuccsessful return: 
 
 `manager/move` Move user to a new team
+Payload required: Which user is issuing the command + Which team the user is to join
 - Succesful return: 
 - Unsuccsessful return: 
 
 `team/create` Create a team
+Payload required: The name of the new team
 - Succesful return: 
 - Unsuccsessful return: 
 
 `team/update` Update the name of a team
+Payload required: The name of the team to be changed + the desired new name
 - Succesful return: 
 - Unsuccsessful return: 
 
 `team/delete` Delete a team
+Payload required: The name of the team to be deleted
 - Succesful return: 
 - Unsuccsessful return: 
 
 `project/create` Create a project
+Payload required: The name of the new project
 - Succesful return: "Project created successfully"
 - Unsuccsessful return: "Error has occurred, Something went wrong"
 
 `project/update` Update the name of a project
+Payload required: The name of the project to be changed + the desired new name
 - Succesful return: "Project name successfully updated"
 - Unsuccsessful return: "Error has occurred, The specified project does not exist or something went wrong"
 
 `project/delete` Delete a project
+Payload required: The name of the project to be deleted
 - Succesful return: "Project successfully deleted"
 - Unsuccsessful return: "Error has occurred, The specified project does not exist"
