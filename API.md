@@ -20,8 +20,8 @@ Where the `text` is the most significant for the program as that is what contain
 
 `help [Category]` Lists the commands for a specific category
 - Payload required: Which category of help the user wants
-- Succesful return: 
-- Unsuccessful return: 
+- Succesful return: All commands within the selected category
+- Unsuccessful return: "Error: help category '" + help + "' doesn't exist"
 
 `user/status` View information about yourself 
 - Payload required: Which user is issuing the command
