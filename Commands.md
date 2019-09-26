@@ -6,7 +6,7 @@ There are several commands that users can utilize. All of them, along with descr
 
 `/ma-help-specific [category]` lists the commands for a specific category
 
-##Users
+## Users
 
 `/ma-status` "View information about yourself" - This command shows the user whether they've toggled their time tracking, how many hours they've put in both today and during the week, the project that's currently selected and the team the user is a part of.
 
