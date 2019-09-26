@@ -13,9 +13,15 @@ On this page, information related to the backend side of the program will be dis
 
 Where the `text` is the most significant for the program as that is what contains the argument necessary to run the commands. For example, when running the `team/create` command, `text` is what contains the name for the new team.
 
-`help/general` lists all avalible help
+`help/general` Lists all available help
+- No payload required
+- Succesful return: The 5 categories of help the user can choose from
+- No unsuccessful return
 
-`help/specific` lists the commands for a specific category
+`help/specific` Lists the commands for a specific category
+- Payload required: Which category of help the user wants
+- Succesful return: 
+- Unsuccessful return: 
 
 `user/status` View information about yourself 
 - Payload required: Which user is issuing the command
