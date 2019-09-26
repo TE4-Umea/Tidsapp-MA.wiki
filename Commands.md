@@ -4,7 +4,7 @@ There are several commands that users can utilize. All of them, along with descr
 
 `/ma-help` "Lists all available help" - This command lists 5 categories of help which the user is meant to choose from in the help_specific command.
 
-`/ma-help-specific [category]` "Lists the commands for a specific category" - Allows the user to choose a specific category in which they need help and lists all commands from that category.
+`/ma-help [category]` "Lists the commands for a specific category" - Allows the user to choose a specific category in which they need help and lists all commands from that category.
 
 ## Users
 
