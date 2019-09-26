@@ -17,7 +17,6 @@ Where the `text` is the most significant for the program as that is what contain
 
 `help/specific` lists the commands for a specific category
 
-
 `user/status` View information about yourself 
 - Payload required: Which user is issuing the command
 - Succesful return: 
