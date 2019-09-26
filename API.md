@@ -85,3 +85,5 @@ Where the `text` is the most significant for the program as that is what contain
 - Payload required: The name of the project to be deleted
 - Succesful return: "Project successfully deleted"
 - Unsuccessful return: "Error has occurred, The specified project does not exist"
+
+`debug` Should return a json of the payload
